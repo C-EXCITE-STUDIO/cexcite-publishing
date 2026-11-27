@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  font: 17px/1.65 system-ui, sans-serif;
+  color: #262723;
+  background: #f6f5ef;
+}
+
+main {
+  max-width: 43rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+}
+
+.brand {
+  color: #45483f;
+  font-weight: 650;
+}
+
+a {
+  color: #27534a;
+  text-underline-offset: .18em;
+}
+
+nav {
+  border-top: 1px solid #c8cbc0;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
